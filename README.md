@@ -16,10 +16,10 @@ Exercícios de lógica de programação feitos nas aulas de Python.
 | ------- | --------- |
 | `Exercicio1.py` | Tabela verdade com `and`, `or` e `not` |
 | `Exercicio2.py` | Diz se um número é positivo ou negativo |
-| `Exercicio3.py` | Avalia um pedido de empréstimo a partir do salário |
+| `Exercicio3.py` | Aprova o empréstimo se a parcela for de até 30% do salário |
 | `Exercicio4.py` | Diz se um número é par ou ímpar |
 | `Exercicio5.py` | Calcula o salário líquido com desconto de INSS |
-| `Exercicio6.py` | Compara dois valores |
+| `Exercicio6.py` | Mostra o maior entre dois valores |
 | `Exercicio7.py` | Calcula a média de 3 provas |
 | `Exercicio8.py` | Avalia a aprovação de um candidato pelas notas |
 
